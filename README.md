@@ -1,6 +1,6 @@
 # 🌞 Sentiment_AI — Consumer Sentiment Analysis Skill
 
-> **Translate any consumer product's web reviews into a scored, management-ready report — in under 15 minutes.**
+> **Translate any consumer product's web reviews into a scored, management-ready report in under 15 minutes.**
 
 ---
 
