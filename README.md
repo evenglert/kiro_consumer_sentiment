@@ -53,8 +53,6 @@ Scores are **trust-weighted** — Reddit organic mentions count more than brand 
 
 > **Score: 8.1 / 10 — Excellent**
 
-![Eucerin Sun Oil Control](assets/product.jpg)
-
 The skill was first applied to Eucerin's flagship Sun product for oily skin. Here's what it found across ~15,000 reviews on 7 platforms:
 
 **Top positives:** Matte dry-touch finish · No white cast · Lightweight · Non-greasy · Works under makeup
@@ -79,9 +77,6 @@ Sentiment_AI/
 │   ├── use-case.md                    ← Eucerin applied example (full)
 │   ├── methodology.md                 ← MSCSS deep dive
 │   └── outputs.md                     ← Deliverables guide
-│
-├── assets/
-│   └── product.jpg                    ← Eucerin Sun Oil Control packshot
 │
 ├── outputs/
 │   ├── Summary.md                     ← Executive summary (markdown)
