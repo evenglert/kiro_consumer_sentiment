@@ -160,6 +160,12 @@ Supported categories: skincare · food & supplements · electronics · pharma/OT
 
 ---
 
+## Next Steps
+
+To turn this skill into a full **Kiro autonomous agent**: wrap the skill in a Kiro agent definition file, add a `HeartbeatService` task to schedule periodic re-runs, persist scores to a lightweight store (JSON or SQLite) for delta detection, and wire a delivery tool (Slack MCP or email) to push reports when the composite score shifts beyond a set threshold. The skill logic, scoring, and output generation require no changes.
+
+---
+
 ## Session Context
 
 This skill and its first use case were built in a single Kiro CLI session on **31 August 2026**.  
